@@ -1,0 +1,12 @@
+{
+  "bundleId": "com.box.MindShift",
+  "appleId": "6809492287",
+  "latestVersion": "3.0",
+  "minRequiredVersion": "1.0.0",
+  "storeURL": "https://apps.apple.com/app/id6809492287",
+  "message": {
+    "zh-Hans": "发现新版本，支持逻辑图与经典脑图一键无损切换及 300% 矢量缩放。",
+    "zh-Hant": "發現新版本，支援邏輯圖與經典腦圖一鍵無損切換及 300% 向量縮放。",
+    "en": "A new version is available with instant Logic/Classic layout switching and 300% vector zoom."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "bundleId": "com.box.CoreNote",
+  "appleId": "6806763253",
+  "latestVersion": "2.0.2",
+  "minRequiredVersion": "1.0.0",
+  "storeURL": "https://apps.apple.com/app/id6806763253",
+  "message": {
+    "zh-Hans": "发现新版本，升级温润悬浮信纸与极简纯标题目录。",
+    "zh-Hant": "發現新版本，升級溫潤懸浮信紙與極簡純標題目錄。",
+    "en": "A new version is available with refined floating stationery and a clean title-only directory."
+  }
+}
